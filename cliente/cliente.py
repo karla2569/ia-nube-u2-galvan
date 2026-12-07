@@ -1,7 +1,7 @@
 import requests
 
 # URL base del servidor (en local usa 127.0.0.1:8000; luego cámbiala por la de Render)
-URL_BASE = "http://127.0.0.1:8000"
+URL_BASE = "https://ia-nube-u2-galvan-1.onrender.com"
 
 
 def consumir_servicio():
